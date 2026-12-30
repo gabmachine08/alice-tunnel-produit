@@ -279,10 +279,10 @@ export default function App() {
       {/* ===== 3. LE LIVRE : mockup 1:1 + bénéfices ===== */}
       <section id="livre" className="scroll-mt-28 bg-ivoire px-5 py-20 md:py-28">
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-16">
-          {/* [IMAGE_MOCKUP_EBOOK] — remplacez public/assets/ebook-cover.png (format 1:1, sans retouche) */}
+          {/* [IMAGE_MOCKUP_EBOOK] — remplacez public/assets/product-mockup.jpg (format 1:1, sans retouche) */}
           <div className="mx-auto w-full max-w-[460px]">
             <img
-              src="/assets/ebook-cover.png"
+              src="/assets/product-mockup.jpg"
               alt="Couverture de l'ebook 100 Règles pour ne plus souffrir en amour d'Alice Nonis"
               width={1024}
               height={1024}
@@ -388,7 +388,7 @@ export default function App() {
           <div className="mt-10 rounded-3xl border-2 border-or bg-white p-6 shadow-[0_30px_60px_-30px_rgba(74,14,28,0.3)] sm:p-10">
             {/* [IMAGE_MOCKUP_EBOOK] — offre (format 1:1, taille moyenne) */}
             <img
-              src="/assets/ebook-cover.png"
+              src="/assets/product-mockup.jpg"
               alt="Mockup de l'ebook 100 Règles pour ne plus souffrir en amour"
               width={1024}
               height={1024}
