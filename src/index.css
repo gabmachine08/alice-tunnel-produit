@@ -5,8 +5,8 @@
    Ivoire #FAF6F2 · Bordeaux #4A0E1C · Carmin #9E1B32 · Or champagne #C5A059
    ========================================================================== */
 @theme inline {
-  --font-serif: "Open Sans", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --color-ivoire: #faf6f2;
   --color-bordeaux: #4a0e1c;
@@ -63,7 +63,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 .pb-ai-button {

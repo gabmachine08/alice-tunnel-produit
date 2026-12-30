@@ -189,10 +189,6 @@ export default function App() {
 
       {/* ===== NAVIGATION : onglets à icônes ===== */}
       <ExpandingTabsNavbar
-        logo={
-          /* [LOGO_ALICE_NONIS] — remplacez public/assets/logo-alice-nonis.png (format 1:1) */
-          <img src="/assets/logo-alice-nonis.png" alt="Alice Nonis" className="size-8" />
-        }
         items={NAV_ITEMS}
         cta={{ label: "Obtenir l'ebook", href: "#offre" }}
       />

@@ -7,7 +7,7 @@
  *
  * Dependencies: react, motion, lucide-react
  *
- * Fonts are not bundled. Provide "Plus Jakarta Sans" (400 to 800) on the host page; the component falls back to the
+ * Fonts are not bundled. Provide "Inter" (400 to 800) on the host page; the component falls back to the
  * system sans-serif stack.
  */
 
@@ -373,7 +373,7 @@ const PROVABLY_CSS = `
   --color-cv-purple: #7d1427;
   --color-cv-orchid: #b8324b;
   --color-cv-off: #cfc6c0;
-  --font-cv-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-cv-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
 }
 
 /* The brand's colour and font utilities, defined here so the class names the markup uses resolve on any host */
