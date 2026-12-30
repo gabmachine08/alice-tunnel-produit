@@ -62,7 +62,7 @@ function ExpandingTab({ item, isExpanded, isCurrent, onHover }: {
       transition={SPRING_SETTLE}
       style={{ borderRadius: TAB_RADIUS }}
       className={cn(
-        "flex h-10 items-center gap-2 overflow-hidden px-3 text-sm font-medium outline-none focus-visible:ring-2 focus-visible:ring-ring",
+        "flex h-10 items-center gap-2 overflow-hidden px-2.5 text-sm font-medium sm:px-3 outline-none focus-visible:ring-2 focus-visible:ring-ring",
         isExpanded ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-muted hover:text-foreground",
       )}
     >
@@ -105,7 +105,7 @@ export function ExpandingTabsNavbar({ logo, items, cta, className }: ExpandingTa
           transition={SPRING_SOFT}
           onMouseLeave={() => setHovered(null)}
           style={{ borderRadius: TAB_RADIUS }}
-          className="flex items-center gap-1 border border-border bg-background/90 p-1.5 text-foreground shadow-lg backdrop-blur-xl"
+          className="flex max-w-[calc(100vw-1.5rem)] items-center gap-1 border border-border bg-background/90 p-1.5 text-foreground shadow-lg backdrop-blur-xl"
         >
           {logo && (
             <motion.a layout="position" href="#top" aria-label="Home" className="hidden px-3 sm:block">
