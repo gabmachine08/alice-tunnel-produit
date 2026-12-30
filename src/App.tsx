@@ -187,6 +187,8 @@ export default function App() {
       />
 
       {/* ===== 1. HERO (composant Provably, textes et couleurs Alice Nonis) ===== */}
+      {/* Espace sous la barre de menu fixe pour que le titre ne soit pas masqué */}
+      <div className="pt-28 md:pt-32">
       <Provably
         className="provably-no-nav"
         brand={{ name: "Alice Nonis", href: "#top" }}
@@ -244,6 +246,7 @@ export default function App() {
         }}
         trust={{ label: "Paiement sécurisé · Accès immédiat · Lecture sur tous appareils", logos: [] }}
       />
+      </div>
 
       {/* ===== 2. LE PROBLÈME ===== */}
       <section id="probleme" className="scroll-mt-28 bg-white px-5 py-20 md:py-28">
