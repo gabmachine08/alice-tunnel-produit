@@ -3562,6 +3562,7 @@ const HeroCopy = () => {
   return (
     <div className='cv-container relative z-10 flex flex-col items-center text-center'>
       <div className='cv-copy-halo' aria-hidden />
+      {COPY.eyebrow && (
       <motion.p
         className='cv-enter cv-eyebrow text-cv-violet-deep inline-flex items-center gap-2 rounded-full border border-[#ecdcc0] bg-[#fbf3ea] py-1.5 pr-3.5 pl-1.5 text-[10.5px] font-semibold tracking-[0.24em] uppercase lg:text-[max(10.5px,calc(11.5*var(--cv-u)))]'
         {...fadeUp(ENTRANCE.eyebrow)}
@@ -3572,6 +3573,7 @@ const HeroCopy = () => {
         </span>
         {COPY.eyebrow}
       </motion.p>
+      )}
       <h1 id='cv-hero-title' className='cv-headline font-bold'>
         <motion.span className='cv-enter block' {...lineReveal(ENTRANCE, 0)}>
           <KineticText text={COPY.lines[0]} />

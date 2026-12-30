@@ -180,13 +180,6 @@ export default function App() {
 
   return (
     <div className="bg-background text-foreground">
-      {/* ===== BARRE D'ANNONCE ===== */}
-      <div className="bg-bordeaux px-4 py-2.5 text-center text-[13px] leading-snug text-white">
-        🔥 Offre de lancement spéciale : l'ebook à{" "}
-        <strong className="text-or">{CONFIG.prixActuel}</strong> au lieu de {CONFIG.prixBarre}{" "}
-        <strong className="text-or">({CONFIG.reduction})</strong> + accès immédiat.
-      </div>
-
       {/* ===== NAVIGATION : onglets à icônes ===== */}
       <ExpandingTabsNavbar
         items={NAV_ITEMS}
@@ -199,7 +192,7 @@ export default function App() {
         brand={{ name: "Alice Nonis", href: "#top" }}
         navLinks={[]}
         copy={{
-          eyebrow: "Par Alice Nonis — Coach & Entrepreneure Relationnelle",
+          eyebrow: "",
           lines: ["100 règles pour ne plus", "souffrir en"],
           lastWord: "amour.",
           subtext:
@@ -355,7 +348,7 @@ export default function App() {
               À travers une approche directe, bienveillante et sans tabou, elle partage dans cet ouvrage les 100 principes
               essentiels qu'elle aurait aimé connaître plus tôt, pour ne plus jamais sacrifier sa paix intérieure par amour.
             </p>
-            <p className="mt-6 font-serif text-xl text-carmin italic">— Alice Nonis</p>
+            <p className="mt-6 font-serif text-xl text-carmin ">— Alice Nonis</p>
           </div>
         </div>
       </section>
@@ -374,7 +367,7 @@ export default function App() {
             {TESTIMONIALS.map((t) => (
               <figure key={t.name} className="flex flex-col gap-5 rounded-2xl bg-white p-8 shadow-[0_8px_30px_-14px_rgba(26,22,23,0.15)]">
                 <Stars />
-                <blockquote className="flex-1 text-[15px] leading-relaxed text-charbon italic">« {t.quote} »</blockquote>
+                <blockquote className="flex-1 text-[15px] leading-relaxed text-charbon ">« {t.quote} »</blockquote>
                 <figcaption className="text-sm font-bold text-bordeaux">— {t.name}</figcaption>
               </figure>
             ))}
@@ -493,7 +486,7 @@ export default function App() {
       {/* ===== 8. CTA FINAL ===== */}
       <section className="bg-bordeaux px-5 py-20 text-center text-ivoire md:py-24">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-3xl leading-tight font-bold text-white italic md:text-5xl">
+          <h2 className="text-3xl leading-tight font-bold text-white md:text-5xl">
             Ne remets plus ton bonheur et ton respect à demain.
           </h2>
           <div className="mt-10 flex justify-center">
