@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   THÈME ALICE NONIS — palette de la charte
+   Ivoire #FAF6F2 · Bordeaux #4A0E1C · Carmin #9E1B32 · Or champagne #C5A059
+   ========================================================================== */
+@theme inline {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-ivoire: #faf6f2;
+  --color-bordeaux: #4a0e1c;
+  --color-carmin: #9e1b32;
+  --color-carmin-hover: #7d1427;
+  --color-or: #c5a059;
+  --color-charbon: #1a1617;
+
+  --color-background: #faf6f2;
+  --color-foreground: #1a1617;
+  --color-primary: #4a0e1c;
+  --color-primary-foreground: #ffffff;
+  --color-muted: #f1e9e2;
+  --color-muted-foreground: #6b5f62;
+  --color-border: #e6dcd3;
+  --color-ring: #c5a059;
+}
+
+:root {
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* ==========================================================================
+   BOUTON « pb-ai » — adapté aux couleurs Alice Nonis (carmin + bordeaux)
+   Source : Uiverse.io by prikshit_1236
+   ========================================================================== */
+.pb-ai-button,
+.pb-ai-button * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.pb-ai-button {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: none;
+  outline: none;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+
+  /* Mobile d'abord : le texte long doit tenir sur un écran 9:16 */
+  padding: 18px 28px;
+  border-radius: 999px;
+
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.2;
+
+  background: linear-gradient(180deg, #b8324b 0%, #9e1b32 45%, #7d1427 100%);
+
+  box-shadow:
+    0 0 0 6px rgba(158, 27, 50, 0.12),
+    0 10px 30px rgba(74, 14, 28, 0.35),
+    inset 0 2px 10px rgba(255, 255, 255, 0.22);
+
+  overflow: hidden;
+  isolation: isolate;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+@media (min-width: 640px) {
+  .pb-ai-button {
+    padding: 18px 56px;
+    font-size: 18px;
+  }
+}
+
+/* Reflet du haut */
+.pb-ai-button::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.22),
+    rgba(255, 255, 255, 0.05) 45%,
+    rgba(255, 255, 255, 0)
+  );
+
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Grain + lueur du bas */
+.pb-ai-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+
+  background-image:
+    radial-gradient(
+      circle at bottom center,
+      rgba(255, 255, 255, 0.42) 0%,
+      rgba(255, 255, 255, 0.18) 18%,
+      rgba(255, 255, 255, 0.06) 35%,
+      transparent 65%
+    ),
+    radial-gradient(rgba(255, 255, 255, 0.14) 0.8px, transparent 0.8px),
+    radial-gradient(rgba(255, 255, 255, 0.08) 0.5px, transparent 0.5px),
+    radial-gradient(rgba(0, 0, 0, 0.08) 0.7px, transparent 0.7px);
+
+  background-size:
+    100% 100%,
+    4px 4px,
+    7px 7px,
+    5px 5px;
+
+  background-position:
+    center,
+    0 0,
+    2px 2px,
+    1px 3px;
+
+  opacity: 0.55;
+  mix-blend-mode: overlay;
+
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pb-ai-button > span {
+  position: relative;
+  z-index: 3;
+}
+
+.pb-ai-sparkle {
+  font-size: 18px;
+  transform: translateY(-1px);
+}
+
+.pb-ai-button:hover {
+  transform: translateY(-2px) scale(1.02);
+
+  box-shadow:
+    0 0 0 10px rgba(158, 27, 50, 0.16),
+    0 16px 40px rgba(74, 14, 28, 0.42),
+    inset 0 2px 10px rgba(255, 255, 255, 0.28);
+}
+
+.pb-ai-button:active {
+  transform: scale(0.98);
+}
+
+.pb-ai-button:focus-visible {
+  outline: 2px solid var(--color-or);
+  outline-offset: 4px;
+}
+
+/* ==========================================================================
+   HERO PROVABLY — la navigation du haut est remplacée par la barre à onglets
+   ========================================================================== */
+.provably-no-nav .cv-panel > header {
+  display: none;
+}
+
+/* Le texte du mockup et des cartes reste sur fond ivoire, sans dégradé */
+.cv-hero {
+  background: var(--color-ivoire);
+}
+
+.cv-panel {
+  background: var(--color-ivoire);
+}
