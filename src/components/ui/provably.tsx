@@ -3597,7 +3597,7 @@ const HeroCopy = () => {
           {/* Read as a whole word; the switch and the visible "fficial." follow it */}
           <span className='sr-only'>{COPY.lastWord}</span>
           <VerifyToggle />
-          <span aria-hidden>{COPY.lastWord.slice(1)}</span>
+          <span aria-hidden>{COPY.lastWord}</span>
         </motion.span>
       </h1>
       <motion.p className='cv-enter cv-subtext text-cv-body max-w-[25.2em] text-pretty' {...fadeUp(ENTRANCE.copy)}>
